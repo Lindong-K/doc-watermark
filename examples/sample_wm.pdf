@@ -1,0 +1,310 @@
+%PDF-1.3
+%‚„œ”
+1 0 obj
+<<
+/Producer (pypdf)
+>>
+endobj
+2 0 obj
+<<
+/Type /Pages
+/Count 2
+/Kids [ 4 0 R 10 0 R ]
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+>>
+endobj
+4 0 obj
+<<
+/Contents 5 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/ExtGState <<
+/gRLs0 <<
+/ca 0.32
+>>
+>>
+/Font <<
+/F1 6 0 R
+/F1-0 7 0 R
+/F2 8 0 R
+/F3 9 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+5 0 obj
+<<
+/Length 3170
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+.035294 .411765 .854902 RG
+1.5 w
+n 48 785.8898 m 547.2756 785.8898 l S
+BT /F2 13 Tf 15.6 TL ET
+.035294 .411765 .854902 rg
+BT 1 0 0 1 48 797.8898 Tm (DeepSeek AI) Tj T* ET
+BT /F1 9 Tf 10.8 TL ET
+.545098 .580392 .619608 rg
+BT 1 0 0 1 399.2256 797.8898 Tm (Document Watermark Engine \267 demo) Tj T* ET
+BT /F2 20 Tf 24 TL ET
+.121569 .137255 .156863 rg
+BT 1 0 0 1 48 745.8898 Tm (Document Watermark \227 Design Rules) Tj T* ET
+BT /F1 10.5 Tf 12.6 TL ET
+.141176 .160784 .184314 rg
+BT 1 0 0 1 48 715.8898 Tm (A professional watermark must never interfere with reading. For dense text documents the) Tj T* ET
+BT 1 0 0 1 48 700.8898 Tm (industry standard is a margin-first strategy: left vertical brand text plus a small corner) Tj T* ET
+BT 1 0 0 1 48 685.8898 Tm (mark, both strictly inside the page margins. Full-page tiled watermark patterns are the most) Tj T* ET
+BT 1 0 0 1 48 670.8898 Tm (intrusive option and should be avoided. If an overlay is unavoidable \(for example) Tj T* ET
+BT 1 0 0 1 48 655.8898 Tm (CONFIDENTIAL labels\), the opacity must stay at or below 6% and the watermark must be drawn) Tj T* ET
+BT 1 0 0 1 48 640.8898 Tm (beneath the content layer. Vertical text must be rotated as a single run - never stacked) Tj T* ET
+BT 1 0 0 1 48 625.8898 Tm (character by character. PDF watermarks belong on an overlay layer drawn at known page) Tj T* ET
+BT 1 0 0 1 48 610.8898 Tm (coordinates, not on CSS print positioning.) Tj T* ET
+BT /F2 10 Tf 12 TL ET
+.035294 .411765 .854902 rg
+.945098 .960784 .984314 rg
+n 48 565.8898 500 18 re f*
+.882353 .901961 .933333 RG
+n 48 565.8898 500 18 re S
+BT /F2 9.5 Tf 11.4 TL ET
+.121569 .137255 .156863 rg
+BT 1 0 0 1 56 570.8898 Tm (Format) Tj T* ET
+BT 1 0 0 1 188 570.8898 Tm (Method) Tj T* ET
+1 1 1 rg
+n 48 547.8898 500 18 re f*
+.882353 .901961 .933333 RG
+n 48 547.8898 500 18 re S
+BT /F1 9.5 Tf 11.4 TL ET
+.121569 .137255 .156863 rg
+BT 1 0 0 1 56 552.8898 Tm (PDF) Tj T* ET
+BT 1 0 0 1 188 552.8898 Tm (reportlab + pypdf overlay) Tj T* ET
+.980392 .984314 .992157 rg
+n 48 529.8898 500 18 re f*
+.882353 .901961 .933333 RG
+n 48 529.8898 500 18 re S
+BT /F1 9.5 Tf 11.4 TL ET
+.121569 .137255 .156863 rg
+BT 1 0 0 1 56 534.8898 Tm (DOCX) Tj T* ET
+BT 1 0 0 1 188 534.8898 Tm (Word-native VML header watermark) Tj T* ET
+1 1 1 rg
+n 48 511.8898 500 18 re f*
+.882353 .901961 .933333 RG
+n 48 511.8898 500 18 re S
+BT /F1 9.5 Tf 11.4 TL ET
+.121569 .137255 .156863 rg
+BT 1 0 0 1 56 516.8898 Tm (HTML) Tj T* ET
+BT 1 0 0 1 188 516.8898 Tm (CSS screen watermark) Tj T* ET
+BT /F3 9.5 Tf 11.4 TL ET
+.341176 .376471 .415686 rg
+BT 1 0 0 1 48 487.8898 Tm (Verification: render clean vs watermarked at 1.5x, assert all diff pixels stay in the margins.) Tj T* ET
+BT 1 0 0 1 48 471.8898 Tm (This is page 1 of 2 \227 a second page proves the engine handles multi-page documents.) Tj T* ET
+ 
+
+Q
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+0.035294 0.411765 0.854902 rg
+/gRLs0 gs
+q
+0 1 -1 0 16 420.9449 cm
+BT
+/F1-0 9 Tf
+10.8 TL
+ET
+BT
+1 0 0 1 -45.7695 0 Tm
+(DeepSeek AI \267 Original) Tj
+T*
+ET
+Q
+BT
+/F1-0 7 Tf
+8.4 TL
+ET
+BT
+1 0 0 1 504.0786 16 Tm
+(DeepSeek AI \267 Original) Tj
+T*
+ET
+Q
+
+endstream
+endobj
+6 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+7 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+8 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+9 0 obj
+<<
+/BaseFont /Helvetica-Oblique
+/Encoding /WinAnsiEncoding
+/Name /F3
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+10 0 obj
+<<
+/Contents 11 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/ExtGState <<
+/gRLs0 <<
+/ca 0.32
+>>
+>>
+/Font <<
+/F1 6 0 R
+/F1-0 12 0 R
+/F2 8 0 R
+/F3 9 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+11 0 obj
+<<
+/Length 1198
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+.035294 .411765 .854902 RG
+1.5 w
+n 48 785.8898 m 547.2756 785.8898 l S
+BT /F2 13 Tf 15.6 TL ET
+.035294 .411765 .854902 rg
+BT 1 0 0 1 48 797.8898 Tm (DeepSeek AI) Tj T* ET
+BT /F2 14 Tf 16.8 TL ET
+.121569 .137255 .156863 rg
+BT 1 0 0 1 48 741.8898 Tm (Page Two \227 Multi-page Support) Tj T* ET
+BT /F1 10.5 Tf 12.6 TL ET
+.141176 .160784 .184314 rg
+BT 1 0 0 1 48 717.8898 Tm (Every page receives the same margin watermark at identical coordinates, which is exactly) Tj T* ET
+BT 1 0 0 1 48 702.8898 Tm (what the verification step proves: page-by-page pixel diff with zero differences in the) Tj T* ET
+BT 1 0 0 1 48 687.8898 Tm (reading area. Supported input formats: PDF, HTML, DOCX, TXT and Markdown.) Tj T* ET
+BT /F1 8 Tf 9.6 TL ET
+.545098 .580392 .619608 rg
+BT 1 0 0 1 230.0458 24 Tm (Generated by demo.py \267 DeepSeek AI) Tj T* ET
+ 
+
+Q
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+0.035294 0.411765 0.854902 rg
+/gRLs0 gs
+q
+0 1 -1 0 16 420.9449 cm
+BT
+/F1-0 9 Tf
+10.8 TL
+ET
+BT
+1 0 0 1 -45.7695 0 Tm
+(DeepSeek AI \267 Original) Tj
+T*
+ET
+Q
+BT
+/F1-0 7 Tf
+8.4 TL
+ET
+BT
+1 0 0 1 504.0786 16 Tm
+(DeepSeek AI \267 Original) Tj
+T*
+ET
+Q
+
+endstream
+endobj
+12 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+xref
+0 13
+0000000000 65535 f 
+0000000015 00000 n 
+0000000054 00000 n 
+0000000120 00000 n 
+0000000169 00000 n 
+0000000461 00000 n 
+0000003683 00000 n 
+0000003790 00000 n 
+0000003897 00000 n 
+0000004009 00000 n 
+0000004124 00000 n 
+0000004419 00000 n 
+0000005670 00000 n 
+trailer
+<<
+/Size 13
+/Root 3 0 R
+/Info 1 0 R
+>>
+startxref
+5778
+%%EOF

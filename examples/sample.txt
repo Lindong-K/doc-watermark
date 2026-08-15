@@ -1,0 +1,8 @@
+====================
+  Document Watermark - Sample
+====================
+
+A professional watermark must never interfere with reading. For dense text documents the industry standard is a margin-first strategy: left vertical brand text plus a small corner mark, both strictly inside the page margins. Full-page tiled watermark patterns are the most intrusive option and should be avoided. If an overlay is unavoidable (for example CONFIDENTIAL labels), the opacity must stay at or below 6% and the watermark must be drawn beneath the content layer. Vertical text must be rotated as a single run - never stacked character by character. PDF watermarks belong on an overlay layer drawn at known page coordinates, not on CSS print positioning.
+
+Formats supported: PDF, HTML, DOCX, TXT, MD.
+Verification: render-diff, margin-only assertion.
