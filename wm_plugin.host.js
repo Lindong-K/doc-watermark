@@ -30,15 +30,23 @@ return {
     }
 
     async function locateEngine(srcPath) {
-      // 1) 与目标文档同目录
-      const near = joinPath(dirOf(srcPath), ENGINE_NAME);
-      const a = await readText(near);
-      if (a !== null && a.length > 500) return a;
-      // 2) 工作区根目录（sandboxPolicy.workspaceRoot）
+      // 候选位置（按顺序）：
+      //   1) 目标文档同目录
+      //   2) 目标文档同目录下的 doc-watermark/
+      //   3) 工作区根目录
+      //   4) 工作区根目录下的 doc-watermark/
+      const candidates = [];
+      const docDir = dirOf(srcPath);
+      candidates.push(joinPath(docDir, ENGINE_NAME));
+      candidates.push(joinPath(docDir, 'doc-watermark', ENGINE_NAME));
       const sp = ctx.get('sandboxPolicy');
       if (sp && sp.workspaceRoot) {
-        const b = await readText(joinPath(sp.workspaceRoot, ENGINE_NAME));
-        if (b !== null && b.length > 500) return b;
+        candidates.push(joinPath(sp.workspaceRoot, ENGINE_NAME));
+        candidates.push(joinPath(sp.workspaceRoot, 'doc-watermark', ENGINE_NAME));
+      }
+      for (const path of candidates) {
+        const src = await readText(path);
+        if (src !== null && src.length > 500) return src;
       }
       return null;
     }
@@ -55,7 +63,7 @@ return {
       if (!engineSource) {
         return {
           ok: false,
-          error: '未找到水印引擎脚本 wm_engine.py（应位于文档同目录或工作区根目录）。请先在目标文件夹放置该脚本（Python 依赖: reportlab pypdf pillow pypdfium2 python-docx）'
+          error: '未找到水印引擎脚本 wm_engine.py（应在文档同目录、同目录下的 doc-watermark/、或工作区根目录）。请先放置该脚本（Python 依赖: reportlab pypdf pillow pypdfium2 python-docx）'
         };
       }
 

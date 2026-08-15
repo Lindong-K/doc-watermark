@@ -5,3 +5,7 @@ __pycache__/
 venv/
 .DS_Store
 *.log
+
+# 本地工作产物（不随仓库发布）
+history/
+output/
